@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#0b0b0c">
+<title>EXPOSED — Archive of Fiction</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="top"><a class="logo" href="#/">EXPOSED</a><nav><a href="#/">New</a><a href="#my" id="navMy">My Files</a></nav></header>
+<div id="loader" class="loader"><i></i></div><div id="toast" class="toast"></div>
+<main>
+<section id="home" class="view">
+ <div class="hero"><p class="eyebrow">Confidential · Archive of Fiction</p>
+  <h1>Build a file.<br>Make it dramatic.</h1>
+  <p class="sub">A satire generator for friends who are in on the joke. Every name and date is randomly invented. Nothing here is real.</p></div>
+
+ <form id="form" class="card" autocomplete="off">
+  <h2>Create New Expose</h2>
+  <label>Friend's name<input id="name" required maxlength="40" placeholder="e.g. Mahfuz Rahman"></label>
+  <label>Nickname<input id="nick" maxlength="24" placeholder="e.g. Mahfuz123"></label>
+  <fieldset><legend>Profile title</legend>
+   <label class="chip"><input type="radio" name="title" value="PLAYBOY" checked><span>PLAYBOY</span></label>
+   <label class="chip"><input type="radio" name="title" value="SECRET FILE"><span>SECRET FILE</span></label>
+   <label class="chip"><input type="radio" name="title" value="MYSTERY"><span>MYSTERY</span></label>
+  </fieldset>
+  <label>Friend's photo<input id="photo" type="file" accept="image/*"></label>
+  <div id="prev" class="prev">No photo selected</div>
+  <div class="grid">
+   <label>Entries (10–60)<input id="count" type="number" min="10" max="60" value="55"></label>
+   <label>Date range<select id="range"><option value="1">Last year</option><option value="3" selected>Last 3 years</option><option value="5">Last 5 years</option></select></label>
+   <label>Accent<select id="accent"><option value="#c1121f">Crimson</option><option value="#d99a1e">Amber</option><option value="#3a7bd5">Steel blue</option><option value="#1f9d6b">Emerald</option></select></label>
+   <label>Link expires<select id="expiry"><option value="0">Never</option><option value="1">1 day</option><option value="7">7 days</option><option value="30">30 days</option></select></label>
+  </div>
+  <label>Case note (optional)<input id="note" maxlength="140" placeholder="A dramatic one-liner"></label>
+  <div class="row"><button type="button" id="shuffle" class="ghost">Shuffle list</button></div>
+  <div id="list" class="mini"></div>
+  <label class="check"><input type="checkbox" id="c1"><span>I own this photo and the person in it knows about and agrees to this joke.</span></label>
+  <label class="check"><input type="checkbox" id="c2"><span>I understand all names and dates are randomly generated fiction and will be labelled as such.</span></label>
+  <button class="primary" type="submit">Generate Expose</button>
+ </form>
+
+ <div id="my" class="card"><h2>My Files</h2><div id="mine"><p class="muted">Loading…</p></div></div>
+</section>
+
+<section id="expose" class="view" hidden></section>
+</main>
+<footer class="foot">EXPOSED is a satire tool. All content is fictional and randomly generated.</footer>
+<script type="module" src="script.js"></script>
+</body></html>
