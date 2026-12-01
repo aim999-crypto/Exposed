@@ -5,12 +5,13 @@ import { getStorage, ref, uploadBytes, getDownloadURL, deleteObject } from "http
 
 /* ===== 1. PASTE YOUR FIREBASE CONFIG HERE (see README.md) ===== */
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT.firebaseapp.com",
-  projectId: "YOUR_PROJECT",
-  storageBucket: "YOUR_PROJECT.appspot.com",
-  messagingSenderId: "YOUR_SENDER_ID",
-  appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyBCnBTZYnLGzgsH5qR5GrO79jUSRqT-hPM",
+  authDomain: "exposed-b725a.firebaseapp.com",
+  projectId: "exposed-b725a",
+  storageBucket: "exposed-b725a.firebasestorage.app",
+  messagingSenderId: "970868215638",
+  appId: "1:970868215638:web:1685dd42676c67902fd0f7",
+  measurementId: "G-7TCX43LT74"
 };
 /* true = Firebase Storage (needs Blaze plan). false = compressed photo saved inside Firestore (free Spark plan). */
 const USE_STORAGE = true;
